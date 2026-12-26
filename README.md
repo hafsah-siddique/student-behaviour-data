@@ -5,13 +5,11 @@ Cleaned dataset for exploring university students' lifestyles, academic performa
 
 ## Original Dataset
 
-Rahman, Arifa Tur; Aziz, Md. Abdullah Ibne (2024).
-Dataset_for_Analyzing_University_Students'_Behaviour.
-Mendeley Data, Version 2.
-
-- Dataset: https://data.mendeley.com/datasets/5ny7cth7vw/2
-- DOI: https://doi.org/10.17632/5ny7cth7vw.2
-- Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+Rahman, Arifa Tur; Aziz, Md. Abdullah Ibne (2024),
+“Dataset_for_Analyzing_University_Students'_Behaviour”,
+Mendeley Data, V2.
+DOI: https://doi.org/10.17632/5ny7cth7vw.2
+Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## Modifications
 
